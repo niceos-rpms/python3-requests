@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "requests-2.32.3.tar.gz",
+      "gost12": "1c77ccedcfc63ff38ff2f59603e08e57156bf9f12d265fd4384b9eb6f212e802",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "requests-2.32.3.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/source/r/requests/requests-2.32.3.tar.gz",
+      "sha256": "55365417734eb18255590a9ff9eb97e9e1da868d4ccd6402399eaf68af20a760",
+      "size": 131218,
+      "token": "https://files.pythonhosted.org/packages/source/r/requests/requests-2.32.3.tar.gz",
+      "wanted": "requests-2.32.3.tar.gz"
+    },
+    {
+      "dst_name": "requests-2.32.3-use_system_certs-1.patch",
+      "gost12": "d3f1e4ac8082c6db41499504b5dbf6c389d4bc925e4e3ceee8002d2779f5f0a0",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "requests-2.32.3-use_system_certs-1.patch",
+      "remote_url": "https://www.linuxfromscratch.org/patches/blfs/12.2/requests-2.32.3-use_system_certs-1.patch",
+      "sha256": "4b0ea59b07540df3271929704332853daaa8ef50b445ee0ee4d88f6a968cddaf",
+      "size": 1981,
+      "token": "https://www.linuxfromscratch.org/patches/blfs/12.2/requests-2.32.3-use_system_certs-1.patch",
+      "wanted": "requests-2.32.3-use_system_certs-1.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-requests",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.32.3-1",
+    "name": "python3-requests",
+    "release": "1",
+    "version": "2.32.3"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-requests.spec",
+    "gost12": "80dc872be4c7102d2424af13fbc736acf568e087c6103504ce4f0060065a9e06",
+    "preprocessed_sha256": "995c91113769b7120180456886b4e70e76620c44e3f9f47553a3f80bc4c61a4a",
+    "sha256": "5ba6471e22dc68eafb047919921fdff4a835d1135af4536cf900f313b09e63bf"
+  }
+}

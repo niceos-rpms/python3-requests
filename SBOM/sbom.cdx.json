@@ -1,0 +1,162 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://python-requests.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "python3-requests",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-requests"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.32.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5ba6471e22dc68eafb047919921fdff4a835d1135af4536cf900f313b09e63bf"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d7cd4a412c9fa66983cd879ef45f624a82e20e2f390b6176478804288b7e3463"
+        }
+      ],
+      "purl": "pkg:rpm/python3-requests@2.32.3-1",
+      "type": "library",
+      "version": "2.32.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "55365417734eb18255590a9ff9eb97e9e1da868d4ccd6402399eaf68af20a760"
+        }
+      ],
+      "name": "requests-2.32.3.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/source/r/requests/requests-2.32.3.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "requests-2.32.3.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4b0ea59b07540df3271929704332853daaa8ef50b445ee0ee4d88f6a968cddaf"
+        }
+      ],
+      "name": "requests-2.32.3-use_system_certs-1.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.linuxfromscratch.org/patches/blfs/12.2/requests-2.32.3-use_system_certs-1.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "requests-2.32.3-use_system_certs-1.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "requests",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-requests"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-requests"
+        }
+      ],
+      "purl": "pkg:pypi/requests@2.32.3",
+      "type": "library",
+      "version": "2.32.3"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://python-requests.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Apache-2.0"
+          }
+        }
+      ],
+      "name": "python3-requests",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-requests"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.32.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5ba6471e22dc68eafb047919921fdff4a835d1135af4536cf900f313b09e63bf"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d7cd4a412c9fa66983cd879ef45f624a82e20e2f390b6176478804288b7e3463"
+        }
+      ],
+      "purl": "pkg:rpm/python3-requests@2.32.3-1",
+      "type": "library",
+      "version": "2.32.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
